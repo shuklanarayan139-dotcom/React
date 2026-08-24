@@ -1,4 +1,4 @@
-
+Library = Ready-made tools, jinko tum apne code mein use karte ho.
 React JS ek library hai jo UI banane ke liye use hoti hai. Isme reusable components bana sakte hain.
 
 
